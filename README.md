@@ -1,0 +1,3 @@
+# Steel Control - Sistema de Gerenciamento de Estoque
+
+O **Steel Control** é uma aplicação web desenvolvida em PHP para gerenciar o almoxarifado de uma fabricante de ferramentas manuais[cite: 1]. O sistema soluciona desafios críticos de controle ao registrar entradas e saídas, evitando custos elevados com excesso de estoque e falta de materiais na produção[cite: 1]. A ferramenta garante rastreabilidade e transparência, mantendo um histórico completo das operações e emitindo alertas de estoque mínimo.
